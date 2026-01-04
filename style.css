@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg, #0a043c, #1a0b5c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+}
+
+.box {
+    width: 260px;
+    min-height: 300px;
+    border: 2px dashed rgba(255, 255, 255, 0.6);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.item {
+    background: #ff3c6f;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: grab;
+    user-select: none;
+}
+
+.item:active {
+    cursor: grabbing;
+}
